@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "kind": "bundle",
+  "project_id": "magic-pencil",
+  "id": "ui-concepts",
+  "version": 1,
+  "category": "zzz_others",
+  "folder_id": "1Oe1EuZB-ilZq6j7Frg2dPfV1Fjtpnf1W",
+  "local_path": "outputs",
+  "files": [
+    {
+      "schema": 1,
+      "project_id": "magic-pencil",
+      "id": "ui-concepts-f4ce21ffe67a061ecf33",
+      "version": 1,
+      "category": "zzz_others",
+      "local_path": "outputs/01-lapiz-en-pagina.png",
+      "name": "01-lapiz-en-pagina.png",
+      "bytes": 1641843,
+      "sha256": "94e34cd56dce70db052828dd9fff2e1c32d4fa57bd58aa92bbf1a44f5ddcf46a",
+      "primary": {
+        "provider": "google_drive",
+        "folder_id": "1Oe1EuZB-ilZq6j7Frg2dPfV1Fjtpnf1W",
+        "status": "verified",
+        "file_id": "1W-LdAq0ShkS4Omw04Jt-rptPMEqf6tBB",
+        "verified_at": "2026-12-01T14:08:07.379935+00:00",
+        "verification": "download_size_sha256"
+      },
+      "backup": {
+        "status": "not_requested"
+      },
+      "delivery": {
+        "status": "not_requested"
+      },
+      "bundle_path": "01-lapiz-en-pagina.png"
+    },
+    {
+      "schema": 1,
+      "project_id": "magic-pencil",
+      "id": "ui-concepts-61e8935318737c83902b",
+      "version": 1,
+      "category": "zzz_others",
+      "local_path": "outputs/02-revision-del-issue.png",
+      "name": "02-revision-del-issue.png",
+      "bytes": 1610821,
+      "sha256": "67e31e3c83018130b32b7645db5e21a3feb64c2c9b5c0019ccfd7d2ab28bcdd6",
+      "primary": {
+        "provider": "google_drive",
+        "folder_id": "1Oe1EuZB-ilZq6j7Frg2dPfV1Fjtpnf1W",
+        "status": "verified",
+        "file_id": "1edswZ05lyOs4XgdYW0wO0T5BYenZeZ7G",
+        "verified_at": "2026-12-01T14:08:12.300191+00:00",
+        "verification": "download_size_sha256"
+      },
+      "backup": {
+        "status": "not_requested"
+      },
+      "delivery": {
+        "status": "not_requested"
+      },
+      "bundle_path": "02-revision-del-issue.png"
+    }
+  ]
+}

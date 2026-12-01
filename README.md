@@ -1,0 +1,25 @@
+# Magic Pencil ✏️
+
+Un lápiz para señalar algo en una web y convertirlo en un issue de GitHub que alguien pueda resolver. Sirve para escribir una nota, marcar una captura o grabar una pestaña mientras explicás qué pasa.
+
+**Estado del proyecto:** diseño de producto y arquitectura. Licencia [MIT](LICENSE). La extensión y el servicio todavía están por implementar.
+
+## La experiencia
+
+1. Abrís el lápiz en la página que estás probando. Podés empezar sin cuenta y sin cambiar el código del sitio.
+2. Capturás el problema. El borrador queda en tu navegador, incluso si cerrás el editor.
+3. Revisás qué se va a compartir. Podés exportarlo para tu agente, abrir un borrador en GitHub o publicar en un repo conectado. El arreglo automático es opcional y termina en una propuesta revisable.
+
+| 1 · El lápiz sobre una tienda | 2 · La captura antes de publicar |
+| --- | --- |
+| [Ver la pantalla de captura](https://drive.google.com/file/d/1W-LdAq0ShkS4Omw04Jt-rptPMEqf6tBB/view) | [Ver la pantalla de revisión](https://drive.google.com/file/d/1edswZ05lyOs4XgdYW0wO0T5BYenZeZ7G/view) |
+
+## Para construirlo
+
+- [Especificación de producto](docs/producto.md) · recorridos, alternativas, alcance y pruebas de aceptación.
+- [Arquitectura](docs/arquitectura.md) · permisos de Chrome, grabación, evidencia, identidad, Vercel y agentes.
+- [Pantallas de referencia](docs/pantallas.md) · estados, controles y originales.
+- [Ejemplo de issue y paquete para un agente](docs/ejemplo.md) · qué recibe quien va a trabajar.
+- [Fuentes técnicas](docs/arquitectura.md#fuentes-primarias).
+
+La primera entrega propuesta es una extensión que permite reportar un problema real por texto o captura, con exportación local y borrador en GitHub. El video local es la siguiente entrega. El procesamiento alojado y la publicación directa se agregan sobre ese mismo flujo.
