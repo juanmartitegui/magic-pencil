@@ -1,25 +1,22 @@
 # Magic Pencil ✏️
 
-Recorré una web, señalá cambios y llevate **un prompt editable con todos los pedidos y sus imágenes** para tu agente. Cada tema conserva su página, sus citas y las capturas que lo explican. Después podés convertir la recorrida en una checklist, uno o varios issues o una implementación.
+Grabá la pestaña y contá qué cambiarías. Al terminar, Magic Pencil analiza tu voz y el video, identifica cada pedido y te prepara **un texto editable para pegarle a un agente y un PDF con todas las imágenes marcadas**. Sirve para bugs, features, cambios de texto y preguntas.
 
-**Estado del proyecto:** diseño de producto y arquitectura. Licencia [MIT](LICENSE). La extensión y el servicio todavía están por implementar.
+**Estado del proyecto.** Diseño de producto, referencia visual y demo de la entrega. La grabación y el análisis automático están especificados y pendientes de implementación. Licencia [MIT](LICENSE).
 
 ## La experiencia
 
-1. Iniciás una recorrida. Podés grabar la pestaña y sumar notas o capturas en varias pantallas, incluso al volver a una anterior. El material queda en el navegador.
-2. Al terminar, revisás el índice de pedidos. Cada tema muestra su cita y una tira de imágenes etiquetadas. Podés corregir, juntar, reordenar o quitar temas.
-3. **Exportar recorrida** descarga un ZIP con el prompt y los archivos de imagen. También podés copiar el texto o exportar un PDF con imágenes para agentes que lo admitan. GitHub es un destino opcional después de revisar el paquete.
+1. **Grabar con voz.** Una vez iniciado el recorrido, la barra muestra el micrófono, el tiempo y «Terminar y analizar». La persona habla y usa su sitio. [Ver pantalla](https://drive.google.com/file/d/1Tr09YMKuJ5v-9TOS6PGVBJWIVFl5j52J/view).
+2. **Revisar y copiar.** El plugin ya hizo el análisis. A la izquierda está el copy editable. A la derecha, el PDF con las imágenes numeradas. Los dos botones son «Copiar texto» y «Descargar PDF». [Ver pantalla](https://drive.google.com/file/d/1y9sX0DXnD1oBrMTx780VPXRHr6vFfV99/view).
+3. **Pegar y adjuntar.** En el chat del agente, la persona pega, modifica el alcance si quiere y adjunta un único PDF. El envío queda en manos de la persona. [Ver pantalla](https://drive.google.com/file/d/1ksHknf7thd6_N4v035MPp2fjNd6reumx/view).
 
-| 1 · El lápiz sobre una tienda | 2 · La captura antes de publicar |
-| --- | --- |
-| [Ver la pantalla de captura](https://drive.google.com/file/d/1W-LdAq0ShkS4Omw04Jt-rptPMEqf6tBB/view) | [Ver la pantalla de revisión](https://drive.google.com/file/d/1edswZ05lyOs4XgdYW0wO0T5BYenZeZ7G/view) |
+## Probá el resultado
 
-## Para construirlo
+El ejemplo de Patio contiene cinco pedidos hablados y seis imágenes. El pedido sobre el filtro incluye dos estados en la página 2. [PDF marcado](https://drive.google.com/file/d/1aY7XpZPTG-tvLDiv7Gd4fpNqBt9nLLvr/view) · [Texto que genera el plugin](docs/ejemplo.md) · [Descargar la demo de edición y copia](https://drive.google.com/file/d/1UiJR-tgQHzjlMt_V__kfEVuM82jOvYO_/view).
 
-- [Especificación de producto](docs/producto.md) · recorridos, alternativas, alcance y pruebas de aceptación.
-- [Arquitectura](docs/arquitectura.md) · permisos de Chrome, grabación, evidencia, identidad, Vercel y agentes.
-- [Pantallas de referencia](docs/pantallas.md) · estados, controles y originales.
-- [Ejemplo de issue y paquete para un agente](docs/ejemplo.md) · qué recibe quien va a trabajar.
-- [Fuentes técnicas](docs/arquitectura.md#fuentes-primarias).
+## Especificaciones
 
-El primer piloto se acepta cuando otra persona puede abrir una recorrida exportada, identificar todos los cambios y encontrar sus imágenes sin acceso al navegador original. El contrato de almacenamiento y entrega está en [Recorrida para un agente](docs/recorrida.md).
+- [Producto y criterios de aceptación](docs/producto.md)
+- [Contrato del texto y el PDF](docs/recorrida.md)
+- [Arquitectura, permisos y costos](docs/arquitectura.md)
+- [Diseños de las tres pantallas](docs/pantallas.md)

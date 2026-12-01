@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "kind": "bundle",
+  "project_id": "magic-pencil",
+  "id": "voz-y-video",
+  "version": 1,
+  "category": "zzz_others",
+  "folder_id": "1Oe1EuZB-ilZq6j7Frg2dPfV1Fjtpnf1W",
+  "local_path": "outputs/voz-y-video",
+  "files": [
+    {
+      "schema": 1,
+      "project_id": "magic-pencil",
+      "id": "voz-y-video-22aa650c53d6991f4883",
+      "version": 1,
+      "category": "zzz_others",
+      "local_path": "outputs/voz-y-video/01-grabar.png",
+      "name": "01-grabar.png",
+      "bytes": 1547396,
+      "sha256": "d20909b60b5101184775b866daea25f5f26c2638bed2d9bf8480ab0b3246414a",
+      "primary": {
+        "provider": "google_drive",
+        "folder_id": "1Oe1EuZB-ilZq6j7Frg2dPfV1Fjtpnf1W",
+        "status": "verified",
+        "file_id": "1Tr09YMKuJ5v-9TOS6PGVBJWIVFl5j52J",
+        "verified_at": "2026-12-01T15:24:27.594212+00:00",
+        "verification": "download_size_sha256"
+      },
+      "backup": {
+        "status": "not_requested"
+      },
+      "delivery": {
+        "status": "not_requested"
+      },
+      "bundle_path": "01-grabar.png"
+    },
+    {
+      "schema": 1,
+      "project_id": "magic-pencil",
+      "id": "voz-y-video-36af9dea9df2c2fed3cf",
+      "version": 1,
+      "category": "zzz_others",
+      "local_path": "outputs/voz-y-video/02-revisar-y-copiar.png",
+      "name": "02-revisar-y-copiar.png",
+      "bytes": 1497496,
+      "sha256": "02760ae20e4321cf6f2bfb3cff0698edbc4c6d0c096dec006ff752e94381b146",
+      "primary": {
+        "provider": "google_drive",
+        "folder_id": "1Oe1EuZB-ilZq6j7Frg2dPfV1Fjtpnf1W",
+        "status": "verified",
+        "file_id": "1y9sX0DXnD1oBrMTx780VPXRHr6vFfV99",
+        "verified_at": "2026-12-01T15:24:32.401362+00:00",
+        "verification": "download_size_sha256"
+      },
+      "backup": {
+        "status": "not_requested"
+      },
+      "delivery": {
+        "status": "not_requested"
+      },
+      "bundle_path": "02-revisar-y-copiar.png"
+    },
+    {
+      "schema": 1,
+      "project_id": "magic-pencil",
+      "id": "voz-y-video-cf13bb97801dbeb9547e",
+      "version": 1,
+      "category": "zzz_others",
+      "local_path": "outputs/voz-y-video/03-pegar-y-adjuntar.png",
+      "name": "03-pegar-y-adjuntar.png",
+      "bytes": 1417565,
+      "sha256": "a6aac9885f40b799f1d36df3c6c31950252cf44712a98233b15255e5f1e911d9",
+      "primary": {
+        "provider": "google_drive",
+        "folder_id": "1Oe1EuZB-ilZq6j7Frg2dPfV1Fjtpnf1W",
+        "status": "verified",
+        "file_id": "1ksHknf7thd6_N4v035MPp2fjNd6reumx",
+        "verified_at": "2026-12-01T15:24:37.143815+00:00",
+        "verification": "download_size_sha256"
+      },
+      "backup": {
+        "status": "not_requested"
+      },
+      "delivery": {
+        "status": "not_requested"
+      },
+      "bundle_path": "03-pegar-y-adjuntar.png"
+    },
+    {
+      "schema": 1,
+      "project_id": "magic-pencil",
+      "id": "voz-y-video-318641c54081cdbd41e1",
+      "version": 1,
+      "category": "zzz_others",
+      "local_path": "outputs/voz-y-video/probar-copy-paste.html",
+      "name": "probar-copy-paste.html",
+      "bytes": 334589,
+      "sha256": "642967c8bdb2473a997ae9736812ea3d45f7eb4c64eaacbbaa0f069d0b6c45e4",
+      "primary": {
+        "provider": "google_drive",
+        "folder_id": "1Oe1EuZB-ilZq6j7Frg2dPfV1Fjtpnf1W",
+        "status": "verified",
+        "file_id": "1UiJR-tgQHzjlMt_V__kfEVuM82jOvYO_",
+        "verified_at": "2026-12-01T15:24:42.649329+00:00",
+        "verification": "download_size_sha256"
+      },
+      "backup": {
+        "status": "not_requested"
+      },
+      "delivery": {
+        "status": "not_requested"
+      },
+      "bundle_path": "probar-copy-paste.html"
+    },
+    {
+      "schema": 1,
+      "project_id": "magic-pencil",
+      "id": "voz-y-video-91374066ba90c5ca6e2a",
+      "version": 1,
+      "category": "zzz_others",
+      "local_path": "outputs/voz-y-video/recorrida-patio.pdf",
+      "name": "recorrida-patio.pdf",
+      "bytes": 248210,
+      "sha256": "20b97a8e1065aa7639767a366eb7abb7fcdaa8398eedd6f83b7a83d7bbce3948",
+      "primary": {
+        "provider": "google_drive",
+        "folder_id": "1Oe1EuZB-ilZq6j7Frg2dPfV1Fjtpnf1W",
+        "status": "verified",
+        "file_id": "1aY7XpZPTG-tvLDiv7Gd4fpNqBt9nLLvr",
+        "verified_at": "2026-12-01T15:24:47.039755+00:00",
+        "verification": "download_size_sha256"
+      },
+      "backup": {
+        "status": "not_requested"
+      },
+      "delivery": {
+        "status": "not_requested"
+      },
+      "bundle_path": "recorrida-patio.pdf"
+    },
+    {
+      "schema": 1,
+      "project_id": "magic-pencil",
+      "id": "voz-y-video-5f77c560b358fd9bfc60",
+      "version": 1,
+      "category": "zzz_others",
+      "local_path": "outputs/voz-y-video/texto-para-el-agente.md",
+      "name": "texto-para-el-agente.md",
+      "bytes": 996,
+      "sha256": "2c07de54c6ba3846585145492ba3d76bcf5cdc462d6ba32fcdb86e5ebd1279fe",
+      "primary": {
+        "provider": "google_drive",
+        "folder_id": "1Oe1EuZB-ilZq6j7Frg2dPfV1Fjtpnf1W",
+        "status": "verified",
+        "file_id": "1FG_OGZ99WB0ihq2SFV-SGbVZddN3YWRf",
+        "verified_at": "2026-12-01T15:24:50.835455+00:00",
+        "verification": "download_size_sha256"
+      },
+      "backup": {
+        "status": "not_requested"
+      },
+      "delivery": {
+        "status": "not_requested"
+      },
+      "bundle_path": "texto-para-el-agente.md"
+    }
+  ]
+}
