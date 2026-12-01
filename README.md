@@ -12,7 +12,7 @@ Grabá la pestaña y contá qué cambiarías. Al terminar, Magic Pencil analiza 
 
 ## Probá el resultado
 
-El ejemplo de Patio contiene cinco pedidos hablados y seis imágenes. El pedido sobre el filtro incluye dos estados en la página 2. [PDF marcado](https://drive.google.com/file/d/1aY7XpZPTG-tvLDiv7Gd4fpNqBt9nLLvr/view) · [Texto que genera el plugin](docs/ejemplo.md) · [Descargar la demo de edición y copia](https://drive.google.com/file/d/1UiJR-tgQHzjlMt_V__kfEVuM82jOvYO_/view).
+El ejemplo de Patio contiene cinco pedidos hablados y seis imágenes. El pedido sobre el filtro incluye dos estados en la página 2. [PDF marcado](https://drive.google.com/file/d/1aY7XpZPTG-tvLDiv7Gd4fpNqBt9nLLvr/view) · [Texto que genera el plugin](docs/ejemplo.md) · [Descargar la demo de edición y copia](https://drive.google.com/file/d/1sKp5CN358tN4p5eXN07WlTFfFOT3wqz7/view).
 
 ## Especificaciones
 

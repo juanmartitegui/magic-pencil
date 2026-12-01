@@ -14,6 +14,6 @@ El plugin ya hizo el análisis. A la izquierda está el copy editable. A la dere
 
 En el chat del agente, la persona pega, modifica el alcance si quiere y adjunta un único PDF. El envío queda en manos de la persona. [Ver pantalla](https://drive.google.com/file/d/1ksHknf7thd6_N4v035MPp2fjNd6reumx/view).
 
-La demo permite editar y copiar el texto y descargar el PDF desde el navegador. Para probarla sin conexión, descargar el HTML y abrirlo localmente. [Demo de la revisión](https://drive.google.com/file/d/1UiJR-tgQHzjlMt_V__kfEVuM82jOvYO_/view).
+La demo incluye «Copiar texto + PDF» y «Copiar solo PDF» para probar el pegado en distintos clientes. También se puede copiar sólo el texto editado o descargar el archivo. El navegador puede escribir el PDF en formato web personalizado. Confirmar la compatibilidad en cada chat observando si aparece un adjunto al pegar. Para probarla sin conexión, descargar el HTML y abrirlo localmente. [Demo de la revisión](https://drive.google.com/file/d/1sKp5CN358tN4p5eXN07WlTFfFOT3wqz7/view).
 
 [Manifiesto de los diseños y el ejemplo](../marketing/assets/voz-y-video/v1.json).

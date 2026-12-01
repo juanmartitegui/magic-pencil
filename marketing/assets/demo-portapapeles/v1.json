@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "project_id": "magic-pencil",
+  "id": "demo-portapapeles",
+  "version": 1,
+  "category": "zzz_others",
+  "local_path": "outputs/voz-y-video/probar-copy-paste.html",
+  "name": "probar-copy-paste.html",
+  "bytes": 336343,
+  "sha256": "8c306fc9b2cac81b59e12f217f8211193165e3cd11060dba48af847dc856792a",
+  "primary": {
+    "provider": "google_drive",
+    "folder_id": "1Oe1EuZB-ilZq6j7Frg2dPfV1Fjtpnf1W",
+    "status": "verified",
+    "file_id": "1sKp5CN358tN4p5eXN07WlTFfFOT3wqz7",
+    "verified_at": "2026-12-01T15:40:54.856498+00:00",
+    "verification": "download_size_sha256"
+  },
+  "backup": {
+    "status": "not_requested"
+  },
+  "delivery": {
+    "status": "not_requested"
+  }
+}
