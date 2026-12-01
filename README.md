@@ -7,8 +7,8 @@ Un lápiz para señalar algo en una web y convertirlo en un issue de GitHub que 
 ## La experiencia
 
 1. Abrís el lápiz en la página que estás probando. Podés empezar sin cuenta y sin cambiar el código del sitio.
-2. Capturás el problema. El borrador queda en tu navegador, incluso si cerrás el editor.
-3. Revisás qué se va a compartir. Podés exportarlo para tu agente, abrir un borrador en GitHub o publicar en un repo conectado. El arreglo automático es opcional y termina en una propuesta revisable.
+2. Señalás un elemento, explicás un problema o pedís una feature. El borrador queda en tu navegador, incluso si cerrás el editor.
+3. Revisás qué se va a compartir. Podés exportarlo para tu agente, abrir un borrador en GitHub o publicar en un repo conectado. Podés leer y responder aclaraciones en el mismo issue. Una implementación por agente es opcional y termina en una propuesta revisable.
 
 | 1 · El lápiz sobre una tienda | 2 · La captura antes de publicar |
 | --- | --- |
@@ -22,4 +22,4 @@ Un lápiz para señalar algo en una web y convertirlo en un issue de GitHub que 
 - [Ejemplo de issue y paquete para un agente](docs/ejemplo.md) · qué recibe quien va a trabajar.
 - [Fuentes técnicas](docs/arquitectura.md#fuentes-primarias).
 
-El primer piloto alojado convierte nota, URL y captura en un issue redactado por IA, revisado por el autor y publicado en el repo elegido. Quien reporta sólo conecta GitHub. El operador configura la inferencia en Vercel. La exportación local queda disponible sin cuenta y sin consumo de IA. El video viene en la siguiente etapa.
+El primer piloto asocia cada pedido a su página y a los controles señalados. Usa el modelo local de Chrome cuando está disponible y una plantilla en los demás equipos. El autor revisa, publica y puede continuar la conversación desde el lápiz. Para procesamiento remoto, el administrador conecta la cuenta de IA de su equipo una sola vez. El video con voz puede analizarse con Gemini o exportarse al agente del equipo.

@@ -59,3 +59,16 @@ El Markdown enlaza a los archivos relativos. El JSON usa el mismo ID para el mis
 ```
 
 El issue publicado contiene el contenido aprobado y enlaces al visor cuando hay servicio conectado. La grabación cruda se excluye salvo elección expresa. La hipótesis sobre qué parte del código falla corresponde a quien investiga el issue.
+
+## Una feature y su aclaración
+
+En una preview de Patio, el autor navega de «Pedidos» a un detalle y vuelve con el botón Atrás. Señala la barra de la tabla y dice «Quiero descargar estos pedidos en CSV». El lápiz prepara el título **Exportar pedidos a CSV**, incluye la ruta `/admin/pedidos` y vincula el pedido a la barra que existe hoy. El botón Exportar todavía no existe.
+
+| Tiempo | Página | Contexto observado |
+| --- | --- | --- |
+| 00:02 | /admin/pedidos | Clic en el enlace «Ver pedido». |
+| 00:06 | /admin/pedidos/ejemplo | Se abre el detalle. |
+| 00:09 | /admin/pedidos | Vuelta a la lista. |
+| 00:12 | /admin/pedidos | Selección de la barra con rol toolbar y test ID ficticio `orders-toolbar`. |
+
+El desarrollador pregunta en GitHub «¿Exportamos todo o sólo los resultados filtrados?». El autor lee la pregunta en el lápiz y responde «Sólo los filtrados, con las columnas que estoy viendo». Esa respuesta queda como comentario en el mismo issue y aporta el criterio de aceptación. Cuando hay una preview nueva, puede volver a ese hilo y adjuntar otra captura.

@@ -1,6 +1,6 @@
 # Especificación de producto
 
-**Decisión de arranque · 1 de diciembre de 2026.** Empezar con Chrome de escritorio para la persona que mantiene un repo y prueba su propia web o una preview. Queremos que pueda señalar el problema mientras lo está viendo, y que el desarrollador o su agente reciba suficiente evidencia para ubicarlo.
+**Decisión de arranque · 1 de diciembre de 2026.** Empezar con Chrome de escritorio para la persona que mantiene un repo y prueba su propia web o una preview. Queremos que pueda señalar un problema, proponer una capacidad o hacer una pregunta en contexto y continuar la conversación hasta resolverla.
 
 ## Qué instalar
 
@@ -23,9 +23,15 @@ La extensión amortiza la instalación en todos los sitios de un mismo revisor. 
 | Primer envío sin conectar | Ingresar el repo una vez. Elegir **Abrir borrador en GitHub**, revisar y publicar allí. | Usa la sesión que el usuario ya tenga en GitHub. Si hay una imagen, descargarla y pegarla o arrastrarla al formulario. También se puede exportar todo. |
 | Conexión duradera | Desde el editor, elegir **Conectar GitHub**, autorizar la identidad, elegir los repos de la instalación y confirmar sitio → repo. | Los próximos reportes usan ese destino. Un equipo puede requerir aprobación del administrador. El borrador espera. |
 | Uso repetido | Opcionalmente activar **Mostrar siempre en este sitio** y aceptar el permiso del origen. | Lápiz al entrar con conexión vigente. En la revisión aparece **Crear issue** y, al recibir confirmación de GitHub, **Ver issue #N**. |
-| Delegación | Tras crear el issue, elegir **Pedir arreglo** si el repo tiene un agente compatible conectado. | Enlace a la sesión o al PR cuando exista. Si falla el agente se conserva el issue. |
+| Delegación | Tras crear el issue, elegir **Pedir implementación** si el repo tiene un agente compatible conectado. | Enlace a la sesión o al PR cuando exista. Si falla el agente se conserva el issue. |
 
 **Presupuesto de interacción.** Con la extensión instalada y el repo recordado, la meta para una nota es abrir el lápiz, elegir nota y crear el issue desde el editor: tres acciones de producto más la escritura. En modo manual se suma confirmar en GitHub. Primera instalación, permisos del navegador, login, organización y arrastre de archivos se cuentan aparte en la medición real. El dominio se asocia a un repo después de una elección explícita. Las previews y localhost pueden compartir host entre proyectos, por eso el destino siempre es visible y editable.
+
+## Un issue puede ser una conversación de producto
+
+El lápiz acepta bugs, features, mejoras de UX y preguntas. Sugiere un tipo editable y conserva la nota literal. Un bug documenta lo observado y lo esperado cuando se conoce. Una feature describe para quién, qué quiere poder hacer y cómo reconocerá que está lista, siempre que esos datos estén en el pedido. Una pregunta conserva el interrogante y el elemento relacionado. Los datos faltantes pueden quedar como dudas para resolver en el hilo.
+
+Al señalar un elemento o grabar un recorrido se adjunta automáticamente su contexto revisable. Para pedir algo que todavía no existe se puede marcar un contenedor, elegir un área vacía o usar sólo la página. Desde el lápiz, el autor puede leer una pregunta del desarrollador o agente, responderla y añadir evidencia en el mismo issue. Probar con una feature sobre una tabla, una aclaración desde GitHub y una segunda captura desde la preview. Debe quedar un solo issue con las tres intervenciones y sus autores.
 
 ## Comportamiento de las tres entradas
 
@@ -39,9 +45,9 @@ La extensión amortiza la instalación en todos los sitios de un mismo revisor. 
 
 | Entrega | Prueba sobre el producto en funcionamiento |
 | --- | --- |
-| **1. Primer ticket asistido** · nota, captura, URL, análisis y publicación en el repo conectado | Una persona señala un control en una preview privada, tapa un dato y conecta GitHub. El modelo devuelve un issue editable con la ruta correcta y evidencia. Se verifica el issue real y que el reportante nunca ingresó una API key. Si elige trabajar localmente puede exportar o abrir el formulario de GitHub. |
+| **1. Primer ticket asistido** · nota, captura, URL, análisis y publicación en el repo conectado | Una persona señala un control en una preview privada, tapa un dato y conecta GitHub. Con el modelo local disponible, el dispositivo propone un issue editable con la ruta correcta, el elemento y la evidencia. También se prueba el camino por plantilla. Se verifica el issue real y que el reportante nunca ingresó una API key. Si elige trabajar localmente puede exportar o abrir el formulario de GitHub. |
 | **2. Recorrida local** · grabador y paquete multimedia | Grabar voz y clics, navegar dos páginas del mismo origen, parar y reproducir audio y video sincronizados. Recuperar lo grabado al cerrar el editor. Probar micrófono rechazado, interrupción y límite de espacio. Un agente con acceso a archivos recibe un Markdown y evidencia que puede abrir. |
-| **3. Análisis de video conectado** · temas con evidencia y publicación | Dos usuarios con permisos diferentes ven únicamente los destinos y evidencia autorizados. Un video con dos pedidos da dos temas editables con frames y marcas de tiempo. Reintentar un envío después de un corte entrega el mismo enlace al issue. Un fallo del proveedor permite exportar el original. |
+| **3. Análisis de video conectado** · temas con evidencia y publicación | Dos usuarios con permisos diferentes ven únicamente los destinos y evidencia autorizados. Un video con dos pedidos da dos temas editables con frames y marcas de tiempo. Reintentar un envío después de un corte entrega el mismo enlace al issue. Un fallo del proveedor del equipo permite exportar el original sin recurrir a una cuenta de Magic Pencil. |
 | **4. Agente conectado** · del issue al PR | En un repo de prueba habilitado, un mantenedor pide el arreglo y obtiene una referencia verificable de la sesión o PR. Dos clics no disparan dos trabajos. Una cuenta sin permiso de escritura puede reportar según la política del repo y no puede encargar el arreglo. |
 
 **Cómo decidir después del piloto.** Medir en cinco mantenedores nuevos el tiempo desde abrir la ficha de instalación hasta el primer issue publicado con evidencia utilizable. Registrar clics, avisos del sistema, desvíos y abandono por etapa. Medir por separado el segundo reporte. Umbral propuesto: cuatro de cinco llegan sin ayuda, mediana menor a dos minutos para la primera captura publicada y menos de treinta segundos para una nota repetida. Baseline y resultado pendientes de una implementación y prueba observada. En pilotos locales se puede cronometrar sin instrumentar las páginas de los usuarios.
