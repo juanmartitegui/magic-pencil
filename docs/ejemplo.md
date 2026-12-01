@@ -29,11 +29,12 @@ El video muestra una sesión de escritorio. No hay evidencia sobre mobile.
 El ZIP contiene los siguientes archivos cuando el autor aprueba ambas imágenes y el video. Un reporte de texto sólo necesita los archivos Markdown y JSON.
 
 ```text
-feedback.md
+feedback-prompt.md
+feedback-pegar.md
 feedback.json
-evidencia/T01-a.png
-evidencia/T01-b.png
-evidencia/recorrida.webm
+imagenes/T01-a.png
+imagenes/T01-b.png
+original/recorrida.webm
 ```
 
 El Markdown enlaza a los archivos relativos. El JSON usa el mismo ID para el mismo tema y expresa los tiempos en milisegundos. Por ejemplo:
@@ -51,10 +52,10 @@ El Markdown enlaza a los archivos relativos. El JSON usa el mismo ID para el mis
     "startMs": 8000,
     "endMs": 14000,
     "quote": "Hice clic en Agregar al carrito y el carrito siguió vacío. Quiero que se agregue la planta",
-    "frames": ["evidencia/T01-a.png", "evidencia/T01-b.png"],
+    "frames": ["imagenes/T01-a.png", "imagenes/T01-b.png"],
     "openQuestions": ["¿También pasa en mobile?"]
   }],
-  "recording": "evidencia/recorrida.webm"
+  "recording": "original/recorrida.webm"
 }
 ```
 

@@ -6,9 +6,13 @@ Dos imágenes de concepto para especificar la interacción antes de construir el
 
 [Abrir la imagen original](https://drive.google.com/file/d/1W-LdAq0ShkS4Omw04Jt-rptPMEqf6tBB/view). El lápiz vive en una esquina, el menú ofrece tres verbos y el pie indica dónde queda el material. Cerrar el menú devuelve el foco a la página.
 
-## 2. Revisar y publicar
+## 2. Revisar y publicar un tema
 
 [Abrir la imagen original](https://drive.google.com/file/d/1edswZ05lyOs4XgdYW0wO0T5BYenZeZ7G/view). El estado conectado hace visibles el destino, la captura final, el texto y la acción de publicación. En modo local, el botón principal pasa a «Abrir borrador en GitHub». En una pantalla angosta la evidencia queda encima del formulario.
+
+## Revisión de la recorrida completa
+
+La segunda imagen ilustra un tema individual conectado a GitHub. Para una recorrida hay una vista previa: índice de temas a la izquierda, cita y todas las imágenes del tema a la derecha, cada una con ID, página y tiempo. La acción principal es **Exportar recorrida**. Mantener **Copiar prompt**, **PDF con imágenes** y el envío a GitHub como destinos explícitos.
 
 ## Fuente de diseño
 
