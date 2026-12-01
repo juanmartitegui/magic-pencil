@@ -2,6 +2,24 @@
 
 **Decisión.** La captura pertenece al navegador. El servidor interviene cuando el autor elige analizar o compartir. La extensión debe seguir sirviendo como herramienta local aunque el operador no configure un backend.
 
+## Stack del piloto y credenciales
+
+| Pieza | Elección | Responsabilidad |
+| --- | --- | --- |
+| Extensión | WXT, React y TypeScript | Empaquetar Manifest V3 y compartir componentes entre lápiz y editor. |
+| Captura y almacenamiento local | APIs de Chrome, Canvas 2D, MediaRecorder y Dexie sobre IndexedDB | Capturar la pestaña real, dibujar y tapar datos, guardar borradores y bloques de video. |
+| Servicio | Next.js en Vercel, Postgres y `@vercel/blob` | Autenticar, vincular el repo y servir la evidencia privada. Incorporar Workflow para el análisis largo de video. |
+| Análisis | `@google/genai`, Gemini 3.6 Flash y Zod | Leer nota, captura o grabación con voz. Solicitar JSON estructurado, validar forma y comprobar que los tiempos y referencias correspondan a la evidencia entregada. |
+| Issues | Octokit y GitHub App | Publicar el título y el Markdown aprobados con la identidad autorizada, guardar y devolver la URL del issue. |
+
+**Quién paga.** En la versión alojada el operador configura una única credencial de Gemini en el servidor y financia la inferencia hasta un tope. Quien reporta inicia sesión con GitHub y elige su repo; no hay campo de API key en la extensión. En self-hosting configura la credencial una sola vez quien despliega esa instancia. GitHub autoriza la publicación del issue y Gemini procesa la evidencia. El producto y la exportación local siguen disponibles al agotar el presupuesto. Reservar el costo máximo por solicitud de forma atómica antes de llamar al proveedor y limitar por usuario y por instalación. Configurar un presupuesto positivo requiere una decisión del operador.
+
+**De la página al ticket.** Al empezar la nota o congelar la imagen, guardar la URL del documento activo en ese instante. Para video, guardar también los cambios de ruta con tiempo. Conservar de base origen y ruta, retirar credenciales, parámetros y fragmento, y permitir editar rutas sensibles o incluir sólo un parámetro o una ruta hash necesarios. Mostrar la URL final al autor. El servidor usa esa referencia tal cual en el issue. El modelo recibe la evidencia elegida y el contexto de página aprobado; no necesita abrir la URL, acceder al sitio privado ni recibir cookies. Si no hay evidencia para el resultado esperado, dejar una pregunta. Renderizar a Markdown el resultado validado y permitir editar antes de publicar.
+
+**Prueba del primer corte.** Sobre una preview autenticada, escribir «acá hago clic en pagar y me vuelve al carrito», adjuntar una captura y elegir preparar el ticket. Esperamos un título concreto, la URL revisada, el resultado observado y una referencia válida a la imagen. Rechazar una causa técnica inventada. Al confirmar, comprobar el issue en el repo y verificar que jamás se pidió una clave al reportante. Con cuota agotada, probar que la misma evidencia se puede publicar con plantilla sin llamar al modelo.
+
+Referencias de las bibliotecas: [WXT](https://wxt.dev/), [Dexie](https://dexie.org/), [SDK de Google para video](https://ai.google.dev/gemini-api/docs/video-understanding), [salida estructurada](https://ai.google.dev/gemini-api/docs/structured-output) y [Octokit](https://octokit.github.io/rest.js/).
+
 ## 1. Extensión y permisos
 
 Usar TypeScript, Manifest V3 y una página de revisión propia de la extensión. Un content script monta el lápiz en Shadow DOM para aislar los estilos. El service worker coordina acciones. El editor y el grabador viven fuera del documento del sitio.

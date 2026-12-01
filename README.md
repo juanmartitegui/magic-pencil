@@ -22,4 +22,4 @@ Un lápiz para señalar algo en una web y convertirlo en un issue de GitHub que 
 - [Ejemplo de issue y paquete para un agente](docs/ejemplo.md) · qué recibe quien va a trabajar.
 - [Fuentes técnicas](docs/arquitectura.md#fuentes-primarias).
 
-La primera entrega propuesta es una extensión que permite reportar un problema real por texto o captura, con exportación local y borrador en GitHub. El video local es la siguiente entrega. El procesamiento alojado y la publicación directa se agregan sobre ese mismo flujo.
+El primer piloto alojado convierte nota, URL y captura en un issue redactado por IA, revisado por el autor y publicado en el repo elegido. Quien reporta sólo conecta GitHub. El operador configura la inferencia en Vercel. La exportación local queda disponible sin cuenta y sin consumo de IA. El video viene en la siguiente etapa.
