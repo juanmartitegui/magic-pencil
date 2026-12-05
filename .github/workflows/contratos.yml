@@ -1,0 +1,35 @@
+name: Documentación del producto
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  contratos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Licencia y especificación
+        run: |
+          test -s LICENSE && test -s docs/producto.md
+      - name: Referencias locales
+        run: |
+          python3 - <<'PYTHON'
+          import re
+          from pathlib import Path
+          from urllib.parse import unquote, urlsplit
+
+          for link in re.findall(r'\]\(([^)]+)\)', Path('README.md').read_text()):
+              target = urlsplit(link)
+              if not target.scheme and not target.netloc and target.path:
+                  if not Path(unquote(target.path)).exists():
+                      raise SystemExit(f'Referencia local ausente: {target.path}')
+          PYTHON
